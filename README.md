@@ -1,6 +1,10 @@
 # OpenGOAL Jak 2 — native macOS ARM64
 
-Found this useful? **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [Donate with crypto](https://github.com/DiMiTriFrog/jak2-macos-arm64/blob/main/.github/DONATE.md#crypto)
+## ❤️ Did this make your day a little easier? :)
+
+If you enjoyed this project, you can buy me dinner. It would mean a lot to me!
+
+**[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [💛 Donate with crypto](https://github.com/DiMiTriFrog/jak2-macos-arm64/blob/main/.github/DONATE.md#crypto)
 
 <p align="center">
   <img src="docs/img/jak2-arm64-preview.png" alt="Jak 2 running in the native ARM64 macOS snapshot" width="960">
